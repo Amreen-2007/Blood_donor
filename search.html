@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="bloodDoner.css">
+  <title> 
+      Blood Doner
+  </title>
+    <meta name="twitter:title" content="Blood Doner">
+  <meta name="og:title" content="Blood Doner">
+  <meta property="twitter:image" content="">
+  <meta property="og:image" content="">
+  <meta name="discription" content="">
+</head>
+
+<body>
+  <div id="webPage">
+    <div id="header">
+      <div id="linkBox">
+        <a href="index.html" class="headerLink">HOME</a>
+        <a href="about.html" class="headerLink">ABOUT US</a>
+        <a href="" class="headerLink">CONTACT</a>
+        <a href="index.html" id="back">×</a>
+      </div>
+    </div>
+    <div id="mainArea">
+      <div class="form">
+        <form id="finder"
+        onsubmit="goToDonor(event)">
+      <label for="district" id="margin">
+        Select District 
+      </label>
+      <select name="District:" id="searchDistrict" required>
+        <option  selected
+        disabled>
+          
+        </option>
+        <option >
+          Lucknow
+        </option>
+        <option >
+          Rae bareli
+        </option>
+       <option >
+          Hardoi
+        </option>
+        <option >
+          Sitapur
+        </option>
+        <option >
+          Unnao
+        </option>
+        <option >
+          Lakhimpur kheri
+        </option>
+        <option >
+          Kanpur Nagar
+        </option>
+        <option >
+          Kanpur Dehat
+        </option>
+        <option >
+          Etawah
+        </option>
+        <option >
+          Farrukhabad
+        </option>
+        <option >
+          Kannauj
+        </option>
+        <option >
+          Auraiya
+        </option>
+        <option >
+          Meerut
+        </option>
+        <option >
+          Ghaziabad
+        </option>
+        <option >
+          Bulandshahar
+        </option>
+        <option >
+          Gautam Buddha Nagar
+        </option>
+        <option >
+          Baghpat
+        </option>
+        <option >
+          Hapur
+        </option>
+        <option >
+          Faizabad
+        </option>
+        <option >
+          Barabanki
+        </option>
+        <option >
+          Ambedkar Nagar
+        </option>
+        <option >
+          Sultanpur
+        </option>
+        <option >
+          Amethi
+        </option>
+        <option >
+          Moradabad
+        </option>
+        <option >
+          Rampur
+        </option>
+        <option >
+          Bijnaur
+        </option>
+        <option >
+          Amroha
+        </option>
+        <option >
+          Sambhal
+        </option>
+        <option >
+          Aligarh
+        </option>
+        <option >
+          Hathras
+        </option>
+        <option >
+          Etawah
+        </option>
+        <option >
+          Kasganj
+        </option>
+        <option >
+          Agra
+        </option>
+        <option >
+          Mathura
+        </option>
+        <option >
+          Mainpuri
+        </option>
+        <option >
+          Firozabad
+        </option>
+        <option >
+          Varanasi
+        </option>
+        <option >
+          Gajipur
+        </option>
+        <option >
+          Chandauli
+        </option>
+        <option >
+          Jaunpur
+        </option>
+        <option >
+          Gorakhpur
+        </option>
+        <option >
+          Mahrajganj
+        </option>
+        <option >
+          Kushinagar
+        </option>
+        <option >
+          Deoria
+        </option>
+        <option >
+          Gonda
+        </option>
+        <option >
+          Balrampur
+        </option>
+        <option >
+          Bahraich
+        </option>
+        <option >
+          Shrawasti
+        </option>
+        <option >
+          Bareilly
+        </option>
+        <option >
+          Shahjahanpur
+        </option>
+        <option >
+          Pilibhit
+        </option>
+        <option >
+          Budaun
+        </option>
+        <option >
+          Prayagraj
+        </option>
+        <option >
+          Kaushambi
+        </option>
+        <option >
+          Fatehpur
+        </option>
+        <option >
+          Pratapgarh
+        </option>
+        <option >
+          Chitrakoot
+        </option>
+        <option >
+          Banda
+        </option>
+        <option >
+          Mahoba
+        </option>
+        <option >
+          Hamirpur
+        </option>
+        <option >
+          Mirzapur
+        </option>
+        <option >
+          Bhadhoi / 
+          Sant Ravidas Nagar (old)
+        </option>
+        <option >
+          Sonbhadra
+        </option>
+        <option >
+          Basti
+        </option>
+        <option >
+          Siddharthnagar
+        </option>
+        <option >
+          Sant Kabir Nagar
+        </option>
+        <option >
+          Jhansi
+        </option><o
+        ption >
+          Lalitpur
+        </option>
+        <option >
+          Jalaun
+        </option>
+        <option >
+          Azamgarh
+        </option>
+        <option >
+          Mau
+        </option>
+        <option >
+          Ballia
+        </option>
+        <option >
+          Saharanpur
+        </option>
+        <option >
+          Shamli
+        </option>
+        <option >
+          Muzaffarnagar
+        </option>
+        <option >
+          other
+        </option>
+ 
+     </select>
+      <label for="blood">
+        Select Blood Group 
+      </label>
+      <select name="Blood group:" id="searchBlood" required>
+        <option  selected disabled>
+          
+        </option>
+        <option >
+          A+
+        </option>
+        <option >
+          A-
+        </option>
+        <option >
+          B+
+        </option>
+        <option >
+          B-
+        </option>
+        <option >
+          AB+
+        </option>
+        <option >
+          AB-
+        </option>
+        <option >
+          O+
+        </option>
+        <option >
+          O-
+        </option>
+      </select>
+      <label for="pincode">Enter Pincode</label>
+      <input type="number" name="Pincode:" id="searchPin"
+      minlength="6" required>
+      <button class="buttons"
+      type="submit">
+         Find
+      </button>
+      
+     </form> 
+    </div>
+      
+    </div>
+  </div>
+  <script src="./script.js"></script>
+</body>
+
+</html>

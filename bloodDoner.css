@@ -1,0 +1,237 @@
+* {
+  text-decoration: none;
+  margin: 0px;
+  padding: 0px;
+  border: none;
+}
+body{
+  background: ghostwhite;
+}
+
+#webPage {
+  height: 100vh;
+  width: 100vw;
+  box-sizing: border-box;
+  background: ghostwhite
+
+  }
+#header{
+  background: red;
+  height: 5vh;
+  border: 1px solid red;
+  width: 100%;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  position: relative;
+  }  
+.headerLink {
+  color: white;
+  font-size: 15px;
+  font-weight: 400;
+  display: inline-block;
+  margin: 1.5vh 4px;
+}  
+#back{
+  font-size: 30px;
+  font-weight: 700;
+  color: white;
+  position: absolute;
+  right: 0.5px;
+}
+.front {
+  font-size: 20px;
+  color: white;
+  background: red;
+  border-radius: 9999px;
+  border: 1px solid red;
+  font-weight: 700;
+  display: inline-block;
+  }
+.button1 {
+  padding: 15px 55px;
+  margin-bottom: 10px;
+} 
+.button2 {
+  padding: 15px 30px;
+  margin-top: 10px;
+}
+h1 {
+  color: red;
+  font-size: 30px;
+  font-weight: 500;
+  text-align: center;
+}
+#mainArea{
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.form{
+  background: rgba(230,230,230,.5);
+  border-radius: 10px;
+  border: .5px solid black;
+  margin: 20px auto;
+  text-align: center;
+}
+#doner{
+  height: 400px;
+  width: 230px ;
+  padding: 5px;
+  
+}
+label {
+  display: block;
+  font-size: 12px;
+  color: black;
+  margin: 10px;
+  width: 90%;
+  font-weight: 500;
+  margin: auto;
+  text-align: left;
+  }
+input , select{
+  background: rgba(220,220,220,.5);
+  height: 20px;
+  display: block;
+  font-size: 12px;
+  color: black;
+  margin: 10px auto;
+  width: 95%;
+  border: .5px solid black;
+  padding: 2px;
+} 
+
+.buttons {
+  font-size: 25px;
+  font-weight: 600;
+  width: 95%;
+  margin: 10px auto;
+  background: yellowgreen;
+  padding: 20px auto;
+  color: white;
+  border: 1px solid yellowgreen;
+  border-radius: 4px;
+}
+#finder {
+  height: 240px;
+  width: 230px;
+} 
+#margin {
+  margin-top: 5px;
+}
+
+#home{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  height: 100vh;
+  
+}  
+#home  button{
+   display: inline-block;
+   font-size: 5vh;
+   font-weight: 700;
+   color: white;
+   background: red; 
+   padding: 10px 90px;
+   border: 1px solid red;
+   border-radius: 9999px;
+   margin-top: 10vh;
+  
+   }
+#home h1 {
+  font-size: 10vh;
+  font-weight: 700;
+  border-top: 2px solid red;
+  border-bottom: 2px solid red;
+}
+
+/* ------------------------------
+   ABOUT PAGE STYLING
+--------------------------------*/
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: ghostwhite;
+}
+
+/* Header */
+.header {
+    background-color: #cc0000;
+    padding: 20px 0;
+    text-align: center;
+    color: white;
+}
+
+#h1 {
+    margin: 0;
+    font-size: 32px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* About Section */
+.about-container {
+    max-width: 850px;
+    margin: 60px auto;
+    padding: 20px;
+}
+
+.card {
+    background: #ffffff;
+    padding: 35px;
+    border-radius: 18px;
+    box-shadow: 0px 0px 18px rgba(255, 0, 0, 0.25);
+    border-left: 8px solid #cc0000;
+}
+
+.card h2 {
+    font-size: 26px;
+    color: #cc0000;
+    text-align: center;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+
+.card p {
+    font-size: 18px;
+    color: #333;
+    line-height: 28px;
+    margin-bottom: 15px;
+}
+
+/* ------------------------------
+   DONOR LIST PAGE STYLING
+--------------------------------*/
+
+#donorContainer {
+    max-width: 400px;
+    margin: 20px auto;
+}
+
+.donorBox {
+    background: white;
+    border: 1px solid red;
+    border-left: 5px solid red;
+    padding: 15px;
+    margin: 15px 2px;
+    border-radius: 8px;
+    box-shadow: 0 0 8px rgba(255,0,0,0.2);
+}
+
+.donorBox p {
+    font-size: 15px;
+    color: #222;
+    line-height: 22px;
+}
+
+#donors h1 {
+  margin: 10px auto ;
+}
